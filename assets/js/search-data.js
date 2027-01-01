@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "publications",
-          description: "Peer-reviewed publications on digital musical instruments, embedded systems, gestural control, and sound spatialization, in reverse chronological order.",
+          description: "Publications on digital musical instruments, embedded systems, gestural control, and sound spatialization, in reverse chronological order.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -30,19 +30,28 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "projects-puara",
+        },{id: "news-the-conseil-des-arts-et-des-lettres-du-québec-calq-funds-the-pôle-numérique-art-science-a-two-year-research-creation-programme-that-i-lead-at-the-sat",
+          title: 'The Conseil des arts et des lettres du Québec (CALQ) funds the Pôle...',
+          description: "",
+          section: "News",},{id: "news-our-article-development-and-evaluation-of-patricia-a-real-time-singing-synthesizer-for-the-brazilian-portuguese-language-written-with-leonardo-a-z-brum-and-edward-d-moreno-is-out-in-música-hodie-more-on-the-project-page",
+          title: 'Our article Development and evaluation of PATRICIA: a real-time singing synthesizer for the...',
+          description: "",
+          section: "News",},{id: "news-invited-talk-at-the-trans-dimensional-technology-amp-amp-art-forum-in-taipei-hosted-by-the-taiwan-contemporary-culture-lab-c-lab-and-the-industrial-technology-research-institute-itri-instruments-not-venues-thirty-years-of-research-creation-at-the-sat",
+          title: 'Invited talk at the Trans-Dimensional Technology &amp;amp;amp; Art Forum in Taipei, hosted by...',
+          description: "",
+          section: "News",},{id: "projects-puara",
           title: 'Puara',
-          description: "Puara is a framework for building and deploy new media installations and New Interfaces for Music Expression",
+          description: "Puara is a framework for building and deploying new media installations and New Interfaces for Music Expression",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Puara/";
             },},{id: "projects-artia",
           title: 'ArtIA',
-          description: "A shared artificial intelligence infrastructure for Quebec cultural organizations (proposal, 2025)",
+          description: "Shared artificial intelligence tools for cultural organizations in Quebec (2023 to 2025)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/artia/";
             },},{id: "projects-audiodice",
           title: 'Audiodice',
-          description: "Dodecahedral omnidirectional loudspeakers for volumetric sound spatialization",
+          description: "Dodecahedral multidirectional loudspeakers for volumetric sound spatialization",
           section: "Projects",handler: () => {
               window.location.href = "/projects/audiodice/";
             },},{id: "projects-freeze",
@@ -57,7 +66,7 @@ ninja.data = [{
               window.location.href = "/projects/guitarami/";
             },},{id: "projects-hybridization-of-physical-and-virtual-spaces",
           title: 'Hybridization of physical and virtual spaces',
-          description: "Telepresence, collective interaction, and interoperable prototyping across hybrid venues",
+          description: "Foundational research for the Suite SAT on telepresence, co-presence, and hybrid performance",
           section: "Projects",handler: () => {
               window.location.href = "/projects/hybridation/";
             },},{id: "projects-integration-of-new-interfaces-of-gestural-control-in-classical-music-performance",
@@ -67,7 +76,7 @@ ninja.data = [{
               window.location.href = "/projects/integration/";
             },},{id: "projects-collective-interaction",
           title: 'Collective interaction',
-          description: "Computer vision tools for creating collective interaction experiences",
+          description: "Computer vision tools for collective interaction, and the origin of Carto (formerly PointMapper)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/interaction-collective/";
             },},{id: "projects-iot-intermedia",
@@ -90,6 +99,16 @@ ninja.data = [{
           description: "New immersive experiences for music appreciation",
           section: "Projects",handler: () => {
               window.location.href = "/projects/osm/";
+            },},{id: "projects-patricia",
+          title: 'PATRICIA',
+          description: "Real-time singing voice synthesis for Brazilian Portuguese",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/patricia/";
+            },},{id: "projects-pôle-numérique-art-science",
+          title: 'Pôle numérique art-science',
+          description: "Research-creation residencies and training for Quebec artists, funded by the CALQ (2026 to 2028)",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pole-art-science/";
             },},{id: "projects-probatio",
           title: 'Probatio',
           description: "Open-source toolkit for prototyping new digital musical instruments conceived by Filipe Calegário",
