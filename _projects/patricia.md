@@ -3,7 +3,7 @@ layout: page
 title: PATRICIA
 description: Real-time singing voice synthesis for Brazilian Portuguese
 importance: 1
-img: assets/img/patricia.jpg
+img: assets/img/placeholder-patricia.png
 category: UFS
 ---
 
@@ -11,4 +11,4 @@ PATRICIA is a real-time singing voice synthesizer for Brazilian Portuguese, deve
 
 A systematic mapping of the literature guided the design and led to a concatenative approach, in which the synthesizer assembles recorded speech units from MBROLA diphone databases while the lyrics of the song are provided in advance as a text file. Leonardo implemented the first version in SuperCollider, with the musical notes arriving through the Musical Instrument Digital Interface (MIDI) protocol. Furthermore, we measured processor usage on a personal computer and on a Raspberry Pi, and both platforms showed low load, which supports the goal of running the synthesizer on embedded devices.
 
-The project produced three publications. A first prototype appeared at the International Computer Music Conference (ICMC) in Hong Kong in 2023, and a proof-of-concept validation followed at the Brazilian Symposium on Computer Music (SBCM) in 2025. The journal article in _Música Hodie_ (2026, [DOI: 10.5216/mh.v26.85249](https://doi.org/10.5216/mh.v26.85249)) reports the complete development, the evaluation of demonstration songs by music educators, and the performance analysis, together with the improvements planned for later versions of the synthesizer.
+The project produced three publications. A first prototype appeared at the International Computer Music Conference (ICMC) in Shenzhen in 2023, and a proof-of-concept validation followed at the Brazilian Symposium on Computer Music (SBCM) in 2025. The journal article in _Música Hodie_ (2026, [DOI: 10.5216/mh.v26.85249](https://doi.org/10.5216/mh.v26.85249)) reports the complete development, the evaluation of demonstration songs by music educators, and the performance analysis, together with the improvements planned for later versions of the synthesizer.

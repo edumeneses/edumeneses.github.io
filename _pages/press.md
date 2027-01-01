@@ -12,7 +12,7 @@ Edu Meneses is a music technologist, digital luthier, composer, and performer wo
 
 As the Research Director at the Société des arts technologiques (SAT), Edu leads research and research-creation in immersion, interaction, and co-creation, uniting fundamental research with applied R&D. He holds a Ph.D. in Music Technology from McGill University (IDMIL and CIRMMT), specializing in embedded systems, gestural control, IoT, and sound spatialization.
 
-Active in the Quebec ecosystem, Edu combines an engineering background with research-creation to build tools that are robust enough for the stage and expressive enough for art exploration.
+Active in the Quebec ecosystem, Edu combines a background in electronics, music composition, and music technology with research-creation to build tools that are robust enough for the stage and expressive enough for art exploration.
 
 ## Long Bio
 
@@ -30,7 +30,7 @@ Through his works and projects, Edu investigates complex topics like latency in 
 
 - 2026: _Instruments, Not Venues: Thirty Years of Research-Creation at the SAT_, invited talk at the Trans-Dimensional Technology & Art Forum, Taiwan Contemporary Culture Lab (C-LAB) and Industrial Technology Research Institute (ITRI), Taipei, Taiwan.
 - 2026: panellist, Civil Society Summit on the AI Industry.
-- 2024: _Emerging Technologies for Innovation_, invited lecture, Global Leaders Institute.
+- 2025: _Emerging Technologies for Innovation_, invited lecture, Global Leaders Institute.
 
 ## Downloads
 
