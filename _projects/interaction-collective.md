@@ -1,13 +1,14 @@
 ---
 layout: page
 title: Collective interaction
-description: Computer vision tools for creating collective interaction experiences
-importance: 3
+description: Computer vision tools for collective interaction, and the origin of Carto (formerly PointMapper)
+importance: 4
+img: assets/img/placeholder-interaction-collective.png
 category: SAT
 ---
 
-This research project aimed to make the creation of collective interaction experiences more accessible, treating collective interaction as any form of gestural interaction between humans in the physical world. The relevant behaviors range from contemporary dancers performing a carefully choreographed piece to a museum audience discovering an installation driven by the capture of their movements. The project was funded through the Programme de soutien aux organismes (PSO) of Quebec's Ministère de l'Économie, de l'Innovation et de l'Énergie (MEIE), and completed in 2025.
+This research project made the creation of collective interaction experiences more accessible. We define collective interaction as gestural interaction between people who share a physical space, from dancers who perform a choreography to a museum audience that discovers an installation through movement. The Programme de soutien aux organismes (PSO) of Quebec's Ministère de l'Économie, de l'Innovation et de l'Énergie (MEIE) funded the project, which ended in 2025. I was the principal investigator, working with Manuel Bolduc and the Innovation department of the Société des arts technologiques (SAT), which carried out the research and exploration.
 
-Our approach relied on non-intrusive capture technologies, which do not require participants to wear equipment on the body. We therefore targeted three research and development questions: which methodologies fuse real-time capture data into a single collective interaction experience; how to ensure the reliability of detection results from computer vision systems, including the adjustment of real-time processing parameters to the capture context; and how to develop high-level descriptive parameters that let detection results enter an ecosystem of software dedicated to interactive content.
+The main result is Carto, first released under the name PointMapper. This open-source tool aligns the streams of several depth cameras in one three-dimensional environment, so that artists can follow the activity of a group in real time over a large area without equipment on the body of the participants. The Innovation department designed and developed the tool, and I supervised the work as Research Director. The department also wrote scripts that detect crowd movements, such as the formation of a circle or the grouping of people in a space. Carto is now part of the [Suite SAT](https://suite.sat.qc.ca).
 
-The work mobilized expertise across the SAT innovation department in visual reconstruction, artificial intelligence for computer vision, and interoperability, with our pose and action estimation software LivePose as the main technical vehicle. Moreover, the project benefited from a collaboration with LAB7, whose mission is to host technological prototyping projects for the performing arts. That collaboration crystallized around three experimentation residencies on interactivity, which supplied the use cases we then analyzed.
+We worked with Les 7 Doigts and the human potential research centre HUPR, and we supported three projects in the performing arts: Pendulum, Utopia, and BEATS. In the BEATS prototype, the tool allowed more than 150 audience members to interact with the generative visuals of the performance. Furthermore, the TRANSVERSAL studio integrated it into _CïO_, an installation presented at the SAT, OBORO, and Galerie Elektra in September 2025.
